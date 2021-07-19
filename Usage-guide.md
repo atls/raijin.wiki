@@ -1,6 +1,6 @@
 # Инструкция по использованию
 
-## Команды
+## Основные команды
 
 ### [actl lint](https://github.com/atls/tools/tree/master/actl/actl-lint)
 
