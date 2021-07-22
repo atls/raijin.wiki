@@ -6,8 +6,6 @@
 
 eslint с использованием кастомного конфига ([built-in](https://github.com/atls/tools/tree/master/code/code-lint/rules))
 
-**На данный момент флаг `--fix` не предусмотрен, аналог - `actl format`**
-
 ### [actl typecheck](https://github.com/atls/tools/tree/master/code/code-typescript/src/config)
 
 Надстройка над `tsc`, после выполнения команды нет никаких аутпут файлов. Его основная задача - проверить проект на наличие ошибок типов, а не сбилдить его
