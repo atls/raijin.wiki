@@ -10,7 +10,7 @@ eslint с использованием кастомного конфига ([bui
 
 Надстройка над `tsc`, после выполнения команды нет никаких аутпут файлов. Его основная задача - проверить проект на наличие ошибок типов, а не сбилдить его
 
-### actl commit
+### [actl commit](https://github.com/atls/tools/tree/master/actl/actl-commit/src)
 
 Запуск [commitizen](https://github.com/commitizen/cz-cli) мастера для создания коммитов
 
